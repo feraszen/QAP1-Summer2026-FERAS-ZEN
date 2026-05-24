@@ -1,0 +1,20 @@
+{
+  "name": "qap1-feras-zen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "passwordGenerator.js",
+  "directories": {
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "jest": "^30.4.2"
+  }
+}
+
